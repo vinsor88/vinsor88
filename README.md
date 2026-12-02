@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Vinay Sharma 👋
 
-<!--
-**vinsor88/vinsor88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA student (IGNOU) from Hyderabad, Telangana, learning web development, one project at a time.
 
-Here are some ideas to get you started:
+## 🔭 Currently
+- Working through a complete web development course (HTML, CSS → JavaScript)
+- Building websites and documents with AI tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+HTML · CSS · Excel · AI tools · Basic video editing
+
+## 🌱 Goals for 2027
+- Finish my web development course and publish my projects here
+- Land my first web development job or internship
+
+## 📫 Reach me
+📧 sharmavs1020@gmail.com
